@@ -1,12 +1,15 @@
 # Directories
+.vscode/
 coverage/
-/dist/
-/lib/
+dist/
+lib/
 node_modules/
-/tmp/
+tmp/
 
 # Files
-*.tgz
 .DS_Store
 .eslintcache
+*.tgz
+*.zip
 oclif.manifest.json
+Thumbs.db
