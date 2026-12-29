@@ -14,7 +14,7 @@ const levelAdapter = { warning: 'warn' }
 const onOpen = (type: string) => () => log.debug(`Connected to ${type} server`)
 
 const onError = (type: string) => (err: EventSourceError) => {
-  log.error(`Connection to ${type} server has failed with status ${err.event.status}`)
+  log.error(`Connection to ${type} server has failed: ${err.event.status ?? err.event.message}`)
   ErrorReport.createAndMaybeRegisterOnTelemetry({
     kind: ErrorKinds.SSE_ERROR,
     originalError: err,
